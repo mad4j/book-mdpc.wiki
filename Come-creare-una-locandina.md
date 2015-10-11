@@ -154,6 +154,8 @@ void draw() {
 }
 ```
 
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step08.png" width="120px" title="">
+
 ### Salviamo il tutto
 
 ```processing
