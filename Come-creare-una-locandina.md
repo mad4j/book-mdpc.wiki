@@ -35,9 +35,9 @@ void setup() {
 
 void draw() {
 }
+```
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step02.png" width="120px" title="">
-```
 
 ### Cosa farò da grande: il Pittore o il Regista
 
