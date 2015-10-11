@@ -20,8 +20,9 @@ void draw() {
 }
 ```
 
-La funzione `setup()` 
-La funzione `draw()`
+Il nostro programma sarà composto da due funzioni principali.
+La funzione `setup()` conterrà le istruzioni necessarie per preparare l'area di disegno. 
+La funzione `draw()`, invece, conterrà le istruzioni per il disegno vero e proprio.
  
 ### Pensiamo un po' più in grande
 
