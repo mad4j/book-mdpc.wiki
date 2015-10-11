@@ -63,7 +63,7 @@ void setup() {
 
 void draw() {
 
-    ellipse(0, 0, 100, 100);
+    ellipse(0, 0, 200, 200);
 }
 ```
 
@@ -81,7 +81,7 @@ void draw() {
 
     translate(width/2.0, height/2.0);
 
-    ellipse(0, 0, 100, 100);
+    ellipse(0, 0, 200, 200);
 }
 ```
 
