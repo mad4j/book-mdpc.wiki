@@ -7,6 +7,8 @@ Premiamo **CTRL-A** e poi **Canc** per cancellare il programma di esempio.
 
 Adesso abbiamo il campo libero per inserire il nostro capolavoro.
 
+
+
 ### Tiriamo fuori lo scheletro dall'armadio
 Nella finestra di editor, inseriamo la struttura principale del nostro programma.
 Premiamo il pulsante **Run**
@@ -117,6 +119,31 @@ void draw() {
 
 
 ### Aggiungiamo un tocco di colore
+
+```processing
+
+void setup() {
+    size(480, 640);
+    noLoop();
+}
+
+void draw() {
+
+    translate(width/2.0, height/2.0);
+
+    float s = 0.6 * min(width, height);
+
+    background(43, 61, 38);
+    stroke(243, 220, 0);
+
+    noFill();
+    strokeWeight(0.15*s);
+
+    ellipse(0, 0, s, s);
+    
+    save("test.png");
+}
+```
 
 ### Salviamo il tutto
 
