@@ -71,7 +71,9 @@ void setup() {
 void draw() {
 
     translate(width/2.0, height/2.0);
-    ellipse(0, 0, 300, 300);
+
+    float s = 0.6 * min(width, height);
+    ellipse(0, 0, s, s);
 }
 ```
 
@@ -87,10 +89,12 @@ void draw() {
 
     translate(width/2.0, height/2.0);
 
-    noFill();
-    strokeWeight(0.15*300);
+    float s = 0.6 * min(width, height);
 
-    ellipse(0, 0, 300, 300);
+    noFill();
+    strokeWeight(0.15*s);
+
+    ellipse(0, 0, s, s);
 }
 ```
 
