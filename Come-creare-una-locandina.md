@@ -51,6 +51,7 @@ void draw() {
 }
 ```
 
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step03.png" width="120px" title="">
 
 ### Disegniamo qualcosa
 
