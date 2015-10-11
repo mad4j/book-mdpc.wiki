@@ -8,7 +8,6 @@ Premiamo **CTRL-A** e poi **Canc** per cancellare il programma di esempio.
 Adesso abbiamo il campo libero per inserire il nostro capolavoro.
 
 
-
 ### Tiriamo fuori lo scheletro dall'armadio
 Nella finestra di editor, inseriamo la struttura principale del nostro programma.
 Premiamo il pulsante **Run**
