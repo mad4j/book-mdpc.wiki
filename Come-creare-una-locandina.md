@@ -1,0 +1,1 @@
+Vediamo un po' come creare una affascinante locandina con Processing.
