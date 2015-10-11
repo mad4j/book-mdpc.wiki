@@ -22,7 +22,7 @@ void draw() {
 La funzione `setup()` 
 La funzione `draw()`
  
-### Diamoci una  dimensione
+### Pensiamo un po' più in grande
 
 ```processing
 void setup() {
@@ -56,11 +56,28 @@ void setup() {
 
 void draw() {
 
-    ellipse(0, 0, 300, 300);
+    ellipse(0, 0, 100, 100);
 }
 ```
 
 ### Cambiamo punto di vista
+
+```processing
+void setup() {
+    size(480, 640);
+    noLoop();
+}
+
+void draw() {
+
+    translate(width/2.0, height/2.0);
+
+    ellipse(0, 0, 100, 100);
+}
+```
+
+
+### Prendiamo le misure
 
 ```processing
 void setup() {
@@ -97,9 +114,6 @@ void draw() {
     ellipse(0, 0, s, s);
 }
 ```
-
-### Prendiamo le misure
-
 
 
 ### Aggiungiamo un tocco di colore
