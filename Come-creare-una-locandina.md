@@ -171,7 +171,7 @@ void draw() {
 ```
 
 
-### Mettiamoci la nostra firma
+### Mettiamoci una firma sopra
 
 
 ```processing
