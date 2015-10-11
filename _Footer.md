@@ -1,2 +1,1 @@
-Manuale di Programmazione Cinematografica
-Daniele Olmisani, 2015
+Manuale di Programmazione Cinematografica - Daniele Olmisani, 2015
