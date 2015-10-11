@@ -147,4 +147,28 @@ void draw() {
 
 ### Salviamo il tutto
 
+```processing
+
+void setup() {
+    size(480, 640);
+    noLoop();
+}
+
+void draw() {
+
+    translate(width/2.0, height/2.0);
+
+    float s = 0.6 * min(width, height);
+
+    background(43, 61, 38);
+    stroke(243, 220, 0);
+
+    noFill();
+    strokeWeight(0.15*s);
+
+    ellipse(0, 0, s, s);
+}
+```
+
+
 ### Mettiamoci la nostra firma
