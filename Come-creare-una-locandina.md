@@ -104,6 +104,8 @@ void draw() {
 }
 ```
 
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step06.png" width="120px" title="">
+
 ### Rifiniamo i dettagli
 
 ```processing
@@ -125,6 +127,7 @@ void draw() {
 }
 ```
 
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step07.png" width="120px" title="">
 
 ### Aggiungiamo un tocco di colore
 
@@ -211,4 +214,3 @@ void draw() {
     save("test.png");
 }
 ```
-
