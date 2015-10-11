@@ -11,7 +11,7 @@ Adesso abbiamo il campo libero per inserire il nostro capolavoro.
 Nella finestra di editor, inseriamo la struttura principale del nostro programma.
 Premiamo il pulsante **Run**
 
-```
+```processing
 void setup() {
 }
 
@@ -23,7 +23,8 @@ La funzione `setup()`
 La funzione `draw()`
  
 ### Diamoci una  dimensione
-```
+
+```processing
 void setup() {
     size(480, 640);
 }
@@ -32,8 +33,9 @@ void draw() {
 }
 ```
 
-### Decidiamo cosa vogliamo fare da grande: il Pittore o il Regista
-```
+### Cosa farò da grande: il Pittore o il Regista
+
+```processing
 void setup() {
     size(480, 640);
     noLoop();
@@ -45,7 +47,8 @@ void draw() {
 
 
 ### Disegniamo qualcosa
-```
+
+```processing
 void setup() {
     size(480, 640);
     noLoop();
@@ -57,9 +60,42 @@ void draw() {
 }
 ```
 
-### Aggiungiamo i colori
+### Cambiamo punto di vista
 
-### Aggiungiamo i dettagli
+```processing
+void setup() {
+    size(480, 640);
+    noLoop();
+}
+
+void draw() {
+
+    translate(width/2.0, height/2.0);
+    ellipse(0, 0, 300, 300);
+}
+```
+
+### Rifiniamo i dettagli
+
+```processing
+void setup() {
+    size(480, 640);
+    noLoop();
+}
+
+void draw() {
+
+    translate(width/2.0, height/2.0);
+
+    noFill();
+    strokeWeight(0.15*300);
+
+    ellipse(0, 0, 300, 300);
+}
+```
+
+
+### Aggiungiamo un tocco di colore
 
 ### Salviamo il tutto
 
