@@ -98,6 +98,9 @@ void draw() {
 }
 ```
 
+### Prendiamo le misure
+
+
 
 ### Aggiungiamo un tocco di colore
 
