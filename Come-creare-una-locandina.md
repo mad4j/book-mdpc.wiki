@@ -140,8 +140,6 @@ void draw() {
     strokeWeight(0.15*s);
 
     ellipse(0, 0, s, s);
-    
-    save("test.png");
 }
 ```
 
@@ -167,6 +165,8 @@ void draw() {
     strokeWeight(0.15*s);
 
     ellipse(0, 0, s, s);
+    
+    save("test.png");
 }
 ```
 
