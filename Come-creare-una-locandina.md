@@ -85,6 +85,7 @@ void draw() {
 }
 ```
 
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step04.png" width="120px" title="">
 
 ### Prendiamo le misure
 
@@ -210,5 +211,4 @@ void draw() {
     save("test.png");
 }
 ```
-
 
