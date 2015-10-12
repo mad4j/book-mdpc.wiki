@@ -74,6 +74,14 @@ Questa aggiunta non comporta grandi cambiamenti nel nostro disegno. Infatti, pre
 Comunque questo passaggio è importante perché stiamo informando Processing che la funzione `draw()` dovrà essere richamata una solo volta, evitando di sovrascrivere il quadro già disegnato.
 
 ### Disegniamo qualcosa
+E' giunto il momento di disegnare qualcosa. Incominciamo con qualcosa di semplice e proviamo a disegnare una circonferenza.
+
+La funzione `ellipse(x, y, w, h)` permette di tracciare una ellise nell'area di disegno.
+Questa funzione accetta quattro parametri:
+* **x** e **y** definiscono il centro della elllisse
+* **w** e **h** la lunghezza dell'asse verticale ed orizzontale della ellisse; se i due valori sono uguali, allora otteniamo una circonferenza
+
+Proviamo a disegnare la nostra circonferenza all'origine degli assi `(0, 0)` con diamtro (per il momento) di 200 pixels.
 
 ```processing
 void setup() {
@@ -87,7 +95,11 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step04.png" width="120px" title="">
+Come nei passi precedenti: dopo aver modificato il testo del programmal, premiamo il pulsante **Run** per vedere aggiornare l'immagine:
+
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step04.png" width="120px" title="Step 04">
+
+
 
 ### Cambiamo punto di vista
 
