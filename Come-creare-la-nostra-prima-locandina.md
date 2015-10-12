@@ -1,23 +1,22 @@
 ### Per iniziare
 In questo capitolo vedremo come creare una locandina utilizzando Processing.
-Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de "Il Signore degli Anelli" (The Lord of the Rings, TBV).
+Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **"Il Signore degli Anelli** (The Lord of the Rings, TBV).
 
 Il risultato finale sarà (più o meno) questo:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step08.png" width="120px" title="Il Signore degli Anelli">
 
-Questo capitolo faremo riferimento a **OpenProcessing**, ma le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficale di **Processing**.
+Questo capitolo faremo riferimento a **OpenProcessing**, ma le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficiale di **Processing**.
 
 ### Prepariamo il piano di lavoro
-Come ogni attività "Fai da te" che si rispetti iniziamo a ripulire il piano di lavoro.
+Come ogni attività __fai da te__ che si rispetti, iniziamo con il ripulire il piano di lavoro.
 Andiamo sulla pagina principale di [OpenProcessing](http://www.openprocessing.org/) e selezioniamo il collegamento [Create a new sketch](http://www.openprocessing.org/sketch/create).
 Sulla tastiera, premiamo **CTRL-A** e poi **Canc** per cancellare il programma di esempio.
 
 Adesso abbiamo il campo libero per inserire il nostro capolavoro.
 
 ### Tiriamo fuori lo scheletro dall'armadio
-Nella finestra di editor, inseriamo la struttura principale del nostro programma.
-Premiamo il pulsante **Run**
+Nella finestra di scrittura, inseriamo la struttura principale del nostro programma.
 
 ```processing
 void setup() {
@@ -27,11 +26,13 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step01.png" width="120px" title="">
+Premiamo il pulsante **Run** per ottenere il seguente risultato:
 
-Il nostro programma sarà composto da due funzioni principali.
-La funzione `setup()` conterrà le istruzioni necessarie per preparare l'area di disegno. 
-La funzione `draw()`, invece, conterrà le istruzioni per il disegno vero e proprio.
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step01.png" width="120px" title="Step 1">
+
+Il nostro programma è composto da due funzioni principali.
+* la funzione `setup()` che conterrà le istruzioni necessarie per preparare l'area di disegno. 
+* la funzione `draw()` che, invece, conterrà le istruzioni per il disegno vero e proprio.
  
 ### Pensiamo un po' più in grande
 
