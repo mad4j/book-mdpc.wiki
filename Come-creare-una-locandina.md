@@ -20,7 +20,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step01.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step01.png" width="120px" title="">
 
 Il nostro programma sarà composto da due funzioni principali.
 La funzione `setup()` conterrà le istruzioni necessarie per preparare l'area di disegno. 
