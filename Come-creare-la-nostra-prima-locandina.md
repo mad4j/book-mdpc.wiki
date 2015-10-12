@@ -1,22 +1,22 @@
 ### Per iniziare
-In questo capitolo vedremo come creare una locandina utilizzando Processing.
+In questo capitolo vedremo come creare una elegante locandina minimalista utilizzando Processing.
 Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **"Il Signore degli Anelli** (The Lord of the Rings, TBV).
 
 Il risultato finale sarà (più o meno) questo:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step08.png" width="120px" title="Il Signore degli Anelli">
 
-Questo capitolo faremo riferimento a **OpenProcessing**, ma le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficiale di **Processing**.
+In questo capitolo faremo esplicito riferimento a **OpenProcessing** (www.openprocessing.org), ma le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficiale di **Processing** (processing.org).
 
 ### Prepariamo il piano di lavoro
-Come ogni attività __fai da te__ che si rispetti, iniziamo con il ripulire il piano di lavoro.
+Come ogni attività *fai da te* che si rispetti, iniziamo con il ripulire il piano di lavoro.
 Andiamo sulla pagina principale di [OpenProcessing](http://www.openprocessing.org/) e selezioniamo il collegamento [Create a new sketch](http://www.openprocessing.org/sketch/create).
 Sulla tastiera, premiamo **CTRL-A** e poi **Canc** per cancellare il programma di esempio.
 
 Adesso abbiamo il campo libero per inserire il nostro capolavoro.
 
 ### Tiriamo fuori lo scheletro dall'armadio
-Nella finestra di scrittura, inseriamo la struttura principale del nostro programma.
+Nella finestra di scrittura (quella tutta bianca perché l'abbiamo appena ripulita), inseriamo la struttura principale del nostro programma.
 
 ```processing
 void setup() {
@@ -47,11 +47,15 @@ void draw() {
 }
 ```
 
-Premendo ancora il pulsante **Run** otteniamo questa nuova immagine:
+Premendo ancora il pulsante **Run** otteniamo questa nuova immagine, un po' più grande rispetto la precedente:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step02.png" width="120px" title="Step 2">
 
+Una immagine sul computer non è composta da tratti continui (come un segno di penna su un foglio), ma come composizione di punti discreti chiamati pixel (un po' come un quadro espressionista del pointillisme).
+
 ### Cosa farò da grande: il Pittore o il Regista
+Processing è nato per costruire sequenze animate, ma può essere anche usato per disegnare immagini statiche.
+Le nostre loncandine non saranno animate, quindi specifichiamo nella sezione `setup()` che il nostro disegno sarà composto da un singolo quandro (o fotogramma).
 
 ```processing
 void setup() {
@@ -63,7 +67,11 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step03.png" width="120px" title="">
+Questa aggiunta non comporta grandi cambiamenti nel nostro disegno. Infatti, premendo il pulsante **Run** otteniamo lo stesso disegno del passo precedente:
+
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step03.png" width="120px" title="Step 3">
+
+Comunque questo passaggio è importante perché stiamo informando Processing che la funzione `draw()` dovrà essere richamata una solo volta, evitando di sovrascrivere il quadro già disegnato.
 
 ### Disegniamo qualcosa
 
