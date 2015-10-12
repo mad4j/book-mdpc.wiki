@@ -106,7 +106,7 @@ void draw() {
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step06.png" width="120px" title="">
 
-### Rifiniamo i dettagli
+### Forgiamo l'Unico Anello
 
 ```processing
 void setup() {
@@ -182,6 +182,8 @@ void draw() {
     save("test.png");
 }
 ```
+
+### Rifiniamo qualche dettaglio
 
 
 ### Mettiamoci una firma sopra
