@@ -105,8 +105,7 @@ Per motivi storici, l'origine degli assi della nostra area di disegno si trova n
 
 ### Cambiamo punto di vista
 Vediamo come sia possibile centrare meglio la nostra circonferenza, in modo che sia completamente inclusa nella area di disegno.
-Per fare questo, utilizzeremo la funzione `translate(dx, dy)`. Questa funzione permette di spostare tutto il disegno. Le variabili `width` ed `height` permettono di far riferimento alla larghezza e alla altezza dell'area di disegno. Quindi il comando `translate(width/2.0, height/2.0)` permette di spostare la circonferenza esattamente al centro dell'area di disegno.
-
+Per fare questo, utilizzeremo la funzione `translate(dx, dy)`. Questa funzione permette di spostare tutto il disegno per una distanza specificata. Le variabili `width` ed `height` permettono di ottenere la larghezza e alla altezza dell'area di disegno. Quindi il comando `translate(width/2.0, height/2.0)` permette di spostare la circonferenza esattamente al centro dell'area di disegno.
 
 ```processing
 void setup() {
@@ -121,6 +120,8 @@ void draw() {
     ellipse(0, 0, 200, 200);
 }
 ```
+
+Questa 
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step05.png" width="120px" title="">
 
