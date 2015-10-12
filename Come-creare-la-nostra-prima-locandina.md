@@ -1,6 +1,6 @@
 ### Per iniziare
 In questo capitolo vedremo come creare una elegante locandina minimalista utilizzando Processing.
-Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **"Il Signore degli Anelli** (The Lord of the Rings, 1978 - http://www.imdb.com/title/tt0077869).
+Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **Il Signore degli Anelli** (The Lord of the Rings, 1978 - http://www.imdb.com/title/tt0077869).
 
 Il risultato finale sarà (più o meno) questo:
 
@@ -99,9 +99,13 @@ Come nei passi precedenti: dopo aver modificato il testo del programmal, premiam
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step04.png" width="120px" title="Step 04">
 
+Oops! Cosa è successo?
+Per motivi storici, l'origine degli assi della nostra area di disegno si trova nell'angolo in alto a sinistra. Inoltre, l'asse delle ordinate (quello delle y, per intenderci) va dall'alto verso il basso, mentre quello delle ascisse (quello delle x) va da sinistra a destra.
 
 
 ### Cambiamo punto di vista
+Vediamo come sia possibile centrare meglio la nostra circonferenza, in modo che sia completamente inclusa nella area di disegno.
+Per fare questo, utilizzaremo la funzionte `translate(dx, dy)`.
 
 ```processing
 void setup() {
