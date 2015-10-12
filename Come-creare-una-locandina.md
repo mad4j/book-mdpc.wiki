@@ -185,16 +185,10 @@ void draw() {
 
 ### Rifiniamo qualche dettaglio
 
-
-### Mettiamoci una firma sopra
-
-
 ```processing
 
-// Manuale di Programmazione Cinematografica
-// Daniele Olmisani, 2015
-
-// The Lord of the Rings
+final color PAPER = color(45, 60, 40);
+final color INK = color(245, 220, 0);
 
 void setup() {
     size(480, 640);
@@ -207,8 +201,45 @@ void draw() {
 
     float s = 0.6 * min(width, height);
 
-    background(43, 61, 38);
-    stroke(243, 220, 0);
+    background(PAPER);
+    stroke(INK);
+
+    noFill();
+    strokeWeight(0.15*s);
+
+    ellipse(0, 0, s, s);
+    
+    save("the-lord-of-the-rings.png");
+}
+```
+
+
+### Mettiamoci una firma sopra
+
+
+```processing
+
+// Manuale di Programmazione Cinematografica
+// Daniele Olmisani, 2015
+
+// The Lord of the Rings
+
+final color PAPER = color(45, 60, 40);
+final color INK = color(245, 220, 0);
+
+void setup() {
+    size(480, 640);
+    noLoop();
+}
+
+void draw() {
+
+    translate(width/2.0, height/2.0);
+
+    float s = 0.6 * min(width, height);
+
+    background(PAPER);
+    stroke(INK);
 
     noFill();
     strokeWeight(0.15*s);
