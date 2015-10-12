@@ -121,7 +121,7 @@ void draw() {
 }
 ```
 
-Questa 
+Premiamo il pulsante **Run** per vedere
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step05.png" width="120px" title="">
 
