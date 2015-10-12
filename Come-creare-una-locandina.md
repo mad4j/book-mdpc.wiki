@@ -179,7 +179,7 @@ void draw() {
 
     ellipse(0, 0, s, s);
     
-    save("test.png");
+    save("the-lord-of-the-rings.png");
 }
 ```
 
@@ -215,6 +215,6 @@ void draw() {
 
     ellipse(0, 0, s, s);
     
-    save("test.png");
+    save("the-lord-of-the-rings.png");
 }
 ```
