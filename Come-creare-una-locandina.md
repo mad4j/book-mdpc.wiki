@@ -37,7 +37,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step02.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step02.png" width="120px" title="">
 
 ### Cosa farò da grande: il Pittore o il Regista
 
@@ -51,7 +51,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step03.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step03.png" width="120px" title="">
 
 ### Disegniamo qualcosa
 
@@ -67,7 +67,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step04.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step04.png" width="120px" title="">
 
 ### Cambiamo punto di vista
 
@@ -85,7 +85,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step05.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step05.png" width="120px" title="">
 
 ### Prendiamo le misure
 
@@ -104,7 +104,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step06.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step06.png" width="120px" title="">
 
 ### Forgiamo l'Unico Anello
 
@@ -127,7 +127,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step07.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step07.png" width="120px" title="">
 
 ### Aggiungiamo un tocco di colore
 
@@ -154,7 +154,7 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/Snaps/step08.png" width="120px" title="">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step08.png" width="120px" title="">
 
 ### Salviamo il tutto
 
