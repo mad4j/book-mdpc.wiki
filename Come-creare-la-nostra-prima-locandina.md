@@ -35,6 +35,8 @@ Il nostro programma è composto da due funzioni principali.
 * la funzione `draw()` che, invece, conterrà le istruzioni per il disegno vero e proprio.
  
 ### Pensiamo un po' più in grande
+L'area di lavoro presentata ha una dimensione predefinita di 100 per 100 punti (pixles).
+Estendiamo il nostro programma per avere una area di disegno più ampia di 640x480 pixels.
 
 ```processing
 void setup() {
@@ -45,7 +47,9 @@ void draw() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step02.png" width="120px" title="">
+Premendo ancora il pulsante **Run** otteniamo questa nuova immagine:
+
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step02.png" width="120px" title="Step 2">
 
 ### Cosa farò da grande: il Pittore o il Regista
 
