@@ -1,6 +1,6 @@
 ### Per iniziare
 In questo capitolo vedremo come creare una elegante locandina minimalista utilizzando Processing.
-Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **"Il Signore degli Anelli** (The Lord of the Rings, TBV).
+Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **"Il Signore degli Anelli** (The Lord of the Rings, 1978 - http://www.imdb.com/title/tt0077869).
 
 Il risultato finale sarà (più o meno) questo:
 
