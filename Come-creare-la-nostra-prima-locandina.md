@@ -1,10 +1,12 @@
 ### Per iniziare
 In questo capitolo vedremo come creare una locandina utilizzando Processing.
-Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina del "Il Signore degli Anelli" (The Lord of the Rings, TBV).
+Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de "Il Signore degli Anelli" (The Lord of the Rings, TBV).
 
 Il risultato finale sarà (più o meno) questo:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step08.png" width="120px" title="Il Signore degli Anelli">
+
+Questo capitolo faremo riferimento a **OpenProcessing**, ma le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficale di **Processing**.
 
 ### Prepariamo il piano di lavoro
 Come ogni attività "Fai da te" che si rispetti iniziamo a ripulire il piano di lavoro.
