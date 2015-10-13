@@ -1,12 +1,12 @@
 ### Per iniziare
 In questo capitolo vedremo come creare una elegante locandina minimalista utilizzando Processing (www.processing.org).
-Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **Il Signore degli Anelli** (The Lord of the Rings, 1978 - http://www.imdb.com/title/tt0077869).
+Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **Il Signore degli Anelli**, film di animazione del 1978, diretto da Ralph Bakshi (The Lord of the Rings - http://www.imdb.com/title/tt0077869).
 
 Il risultato finale sarà (più o meno) questo:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step08.png" width="120px" title="Il Signore degli Anelli">
 
-In questo capitolo faremo riferimento a **OpenProcessing** (www.openprocessing.org) dove è possibile scrivere ed eseguire programmi in Processing senza dover installare niente sul proprio computer. Comunque, le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficiale di **Processing** (www.processing.org).
+In questo capitolo faremo uso di **OpenProcessing** (www.openprocessing.org). Un sito web dove è possibile scrivere ed eseguire programmi in Processing senza dover installare niente sul proprio computer. Comunque, le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficiale di **Processing** (www.processing.org).
 
 ### Prepariamo il piano di lavoro
 Come ogni attività *fai da te* che si rispetti, iniziamo con il ripulire il piano di lavoro.
@@ -35,8 +35,8 @@ Il nostro programma è composto da due funzioni principali.
 * la funzione `draw()` che, invece, conterrà le istruzioni per il disegno vero e proprio.
  
 ### Pensiamo un po' più in grande
-L'area di lavoro presentata ha una dimensione predefinita di 100 per 100 punti (pixles).
-Estendiamo il nostro programma per avere una area di disegno più ampia di 640x480 pixels.
+Il disegno che abbiamo ottenuto ha una dimensione predefinita di 100 per 100 punti (pixles).
+Creiamo un po' di spazio aggiungendo al nostro programma le istruzioni necessario per avere una area di disegno di 640x480 pixels.
 
 ```processing
 void setup() {
@@ -51,11 +51,11 @@ Premendo ancora il pulsante **Run** otteniamo questa nuova immagine, un po' più
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step02.png" width="120px" title="Step 2">
 
-Una immagine sul computer non è composta da tratti continui (come un segno di penna su un foglio), ma come composizione di punti discreti chiamati pixel (un po' come un quadro espressionista del pointillisme).
+Una immagine sul computer non è composta da tratti continui (come un segno di penna su un foglio), ma come composizione di puntini colorati, chiamati pixel (un po' come un quadro espressionista del pointillisme).
 
 ### Cosa farò da grande: il Pittore o il Regista
-Processing è nato per costruire sequenze animate, ma può essere anche usato per disegnare immagini statiche.
-Le nostre loncandine non saranno animate, quindi specifichiamo nella sezione `setup()` che il nostro disegno sarà composto da un singolo quandro (o fotogramma).
+Processing è nato per costruire sequenze animate, ma può essere anche usato (come nel nostro caso) per disegnare immagini statiche.
+Le nostre locandine non saranno animate, quindi specifichiamo nella sezione `setup()` che il nostro disegno sarà composto da un singolo quadro (o fotogramma).
 
 ```processing
 void setup() {
@@ -71,17 +71,19 @@ Questa aggiunta non comporta grandi cambiamenti nel nostro disegno. Infatti, pre
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step03.png" width="120px" title="Step 3">
 
-Comunque questo passaggio è importante perché stiamo informando Processing che la funzione `draw()` dovrà essere richamata una solo volta, evitando di sovrascrivere il quadro già disegnato.
+Comunque questo passaggio è importante perché stiamo informando Processing che la funzione `draw()` dovrà essere richiamata una solo volta. Evitando, in questo modo, di sovrascrivere il quadro già disegnato.
 
 ### Disegniamo qualcosa
 E' giunto il momento di disegnare qualcosa. Incominciamo con qualcosa di semplice e proviamo a disegnare una circonferenza.
 
-La funzione `ellipse(x, y, w, h)` permette di tracciare una ellise nell'area di disegno.
+La funzione `ellipse(x, y, w, h)` permette di tracciare una ellisse nell'area di disegno.
 Questa funzione accetta quattro parametri:
-* **x** e **y** definiscono il centro della elllisse
-* **w** e **h** la lunghezza dell'asse verticale ed orizzontale della ellisse; se i due valori sono uguali, allora otteniamo una circonferenza
+* **x** e **y** definiscono dove posizionare il centro della ellisse
+* **w** e **h** definiscono la lunghezza dell'asse verticale ed orizzontale della ellisse
 
-Proviamo a disegnare la nostra circonferenza all'origine degli assi `(0, 0)` con diamtro (per il momento) di 200 pixels.
+Se i due valori **w** e **h** sono uguali, allora otteniamo una circonferenza
+
+Proviamo a disegnare la nostra circonferenza all'origine degli assi nel punto (0, 0) con diametro, per il momento, di 200 pixels.
 
 ```processing
 void setup() {
@@ -95,17 +97,17 @@ void draw() {
 }
 ```
 
-Come nei passi precedenti: dopo aver modificato il testo del programmal, premiamo il pulsante **Run** per vedere aggiornare l'immagine:
+Dopo aver modificato il testo del programma, premiamo il pulsante **Run** per vedere come abbiamo modificato l'immagine:
 
-<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step04.png" width="120px" title="Step 04">
+<img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step04.png" width="120px" title="Step 4">
 
 Oops! Cosa è successo?
-Per motivi storici, l'origine degli assi della nostra area di disegno si trova nell'angolo in alto a sinistra. Inoltre, l'asse delle ordinate (quello delle y, per intenderci) va dall'alto verso il basso, mentre quello delle ascisse (quello delle x) va da sinistra a destra.
-
+Per motivi prevalentemente storici, l'origine degli assi della nostra area di disegno si trova nell'angolo in alto a sinistra. Inoltre, l'asse delle ordinate (quello delle y, per intenderci) va dall'alto verso il basso, mentre quello delle ascisse (quello delle x) va da sinistra a destra.
 
 ### Cambiamo punto di vista
 Vediamo come sia possibile centrare meglio la nostra circonferenza, in modo che sia completamente inclusa nella area di disegno.
-Per fare questo, utilizzeremo la funzione `translate(dx, dy)`. Questa funzione permette di spostare tutto il disegno per una distanza specificata. Le variabili `width` ed `height` permettono di ottenere la larghezza e alla altezza dell'area di disegno. Quindi il comando `translate(width/2.0, height/2.0)` permette di spostare la circonferenza esattamente al centro dell'area di disegno.
+Per fare questo, utilizzeremo la funzione `translate(dx, dy)`. Questa funzione permette di spostare tutto il disegno per una specifica distanza **orizzontale** (valore dx) e **verticale** (valore dy). Per semplificare i calcoli utilizzeremo le variabili `width` ed `height`. Queste variabile sono definite dal sistema di disegno di Processing e permettono di ottenere, rispettivamente, la larghezza l'altezza dell'area di disegno. 
+Quindi il comando `translate(width/2.0, height/2.0)` non farà altro che spostare la circonferenza esattamente al centro dell'area di disegno.
 
 ```processing
 void setup() {
@@ -121,11 +123,13 @@ void draw() {
 }
 ```
 
-Premiamo il pulsante **Run** per vedere
+Premiamo il pulsante **Run** per aggiornare il disegno:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step05.png" width="120px" title="">
 
 ### Prendiamo le misure
+Abbiamo scelto di disegnare una circonferenza di diametro prefissato (200 pixels)
+
 
 ```processing
 void setup() {
