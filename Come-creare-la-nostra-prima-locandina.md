@@ -128,8 +128,18 @@ Premiamo il pulsante **Run** per aggiornare il disegno:
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step05.png" width="120px" title="">
 
 ### Prendiamo le misure
-Abbiamo scelto di disegnare una circonferenza di diametro prefissato (200 pixels)
+Abbiamo scelto di disegnare una circonferenza di diametro prefissato di 200 pixels. Ma come fare per mantenere le proporzioni invariate indipendentemente dalla dimensioni dell'area di disegno?
+Supponiamo di volere che il diametro della circonferenza sia circa il 60% delle dimensioni dell'area di disegno.
+Con l'istruzione ``float s = 0.6 * min(width, height);`` stiamo dicendo di fare questo:
+* `min(width, height)` scegliamo la dimensione più piccola tra larghezza ed altezza dell'area di disegno
+* `0.6 * min(width, height)` di questo valore ne calcoliamo il 60%
+* `float s = 0.6 * min(width, height)` memorizziamo il valore ottenuto in una variabile di nome **s**
 
+Tra **width** e **height** scegliamo la dimensione più piccola perché la circonferenza non esca fuori dall'area di disegno.
+La parola chiave `float` indica che stiamo trattando valori numerici non interi (con la virgola, per intenderci).
+Una variabile permettere di memorizzare un particolare valore. Tutte le volte che si vorrà utilizzare il valore memorizzata sarà sufficiente inserire il nome della variabile.
+
+In questo modo, con l'istruzione `ellipse(0, 0, s, s)` stiamo chiedendo di disegnare la circonferenza di diametro pari al valore memorizzato nella variabile **s**. 
 
 ```processing
 void setup() {
