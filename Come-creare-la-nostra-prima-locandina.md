@@ -1,12 +1,12 @@
 ### Per iniziare
-In questo capitolo vedremo come creare una elegante locandina minimalista utilizzando Processing.
+In questo capitolo vedremo come creare una elegante locandina minimalista utilizzando Processing (www.processing.org).
 Seguiremo, passo per passo, tutte le operazioni necessarie per creare la locandina de **Il Signore degli Anelli** (The Lord of the Rings, 1978 - http://www.imdb.com/title/tt0077869).
 
 Il risultato finale sarà (più o meno) questo:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step08.png" width="120px" title="Il Signore degli Anelli">
 
-In questo capitolo faremo esplicito riferimento a **OpenProcessing** (www.openprocessing.org), ma le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficiale di **Processing** (processing.org).
+In questo capitolo faremo riferimento a **OpenProcessing** (www.openprocessing.org) dove è possibile scrivere ed eseguire programmi in Processing senza dover installare niente sul proprio computer. Comunque, le stesse operazioni possono essere facilmente ripetute utilizzando l'ambiente di sviluppo ufficiale di **Processing** (www.processing.org).
 
 ### Prepariamo il piano di lavoro
 Come ogni attività *fai da te* che si rispetti, iniziamo con il ripulire il piano di lavoro.
@@ -16,7 +16,7 @@ Sulla tastiera, premiamo **CTRL-A** e poi **Canc** per cancellare il programma d
 Adesso abbiamo il campo libero per inserire il nostro capolavoro.
 
 ### Tiriamo fuori lo scheletro dall'armadio
-Nella finestra di scrittura (quella tutta bianca perché l'abbiamo appena ripulita), inseriamo la struttura principale del nostro programma.
+Nella finestra di scrittura (quella tutta bianca... perché l'abbiamo appena ripulita), inseriamo la struttura principale del nostro programma.
 
 ```processing
 void setup() {
