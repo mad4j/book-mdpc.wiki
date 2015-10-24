@@ -13,7 +13,7 @@ Come ogni attività *fai da te* che si rispetti, iniziamo con il ripulire il pia
 Andiamo sulla pagina principale di [OpenProcessing](http://www.openprocessing.org/) e selezioniamo il collegamento [Create a new sketch](http://www.openprocessing.org/sketch/create).
 Sulla tastiera, premiamo **CTRL-A** e poi **Canc** per cancellare il programma di esempio.
 
-Adesso abbiamo il campo libero per inserire il nostro capolavoro.
+Adesso abbiamo il campo libero per dipingere (ehm... digitare) il nostro capolavoro.
 
 ### Tiriamo fuori lo scheletro dall'armadio
 Nella finestra di scrittura (quella tutta bianca... perché l'abbiamo appena ripulita), inseriamo la struttura principale del nostro programma.
@@ -30,13 +30,18 @@ Premiamo il pulsante **Run** per ottenere il seguente risultato:
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step01.png" width="120px" title="Step 1">
 
-Il nostro programma è composto da due funzioni principali.
+Sempre che, ovviamente, il programma sia stato inserito correttamente.
+
+Diamo un occhiata in dettaglio a quello che abbiamo appena inserito. Il nostro programma è composto da due funzioni principali:
 * la funzione `setup()` che conterrà le istruzioni necessarie per preparare l'area di disegno. 
 * la funzione `draw()` che, invece, conterrà le istruzioni per il disegno vero e proprio.
- 
+
+Queste due funzioni sono eseguite ogni volta che viene premuto il pulsante **Run**. 
+
+
 ### Pensiamo un po' più in grande
-Il disegno che abbiamo ottenuto ha una dimensione predefinita di 100 per 100 punti (pixles).
-Creiamo un po' di spazio aggiungendo al nostro programma le istruzioni necessario per avere una area di disegno di 640x480 pixels.
+Il disegno che abbiamo ottenuto ha una dimensione predefinita di 100 per 100 punti (pixel).
+Creiamo un po' di spazio aggiungendo le istruzioni necessarie per avere una area di disegno di 640x480 pixel.
 
 ```processing
 void setup() {
@@ -51,9 +56,10 @@ Premendo ancora il pulsante **Run** otteniamo questa nuova immagine, un po' più
 
 <img src="https://raw.githubusercontent.com/mad4j/book-mdpc/gh-pages/snaps/step02.png" width="120px" title="Step 2">
 
-Una immagine sul computer non è composta da tratti continui (come un segno di penna su un foglio), ma come composizione di puntini colorati, chiamati pixel (un po' come un quadro espressionista del pointillisme).
+Una immagine sul computer non è composta da tratti continui (come un segno di penna su un foglio), ma è simile ad un quadro di un pittore del Puntinismo (https://it.wikipedia.org/wiki/Puntinismo), composto da tanti puntini colorati. Nel gergo dell'informatica i punti colorati che compongono una immagine sono chiamati pixel.
 
-### Cosa farò da grande: il Pittore o il Regista
+
+### Cosa farò da grande: il Pittore o il Regista?
 Processing è nato per costruire sequenze animate, ma può essere anche usato (come nel nostro caso) per disegnare immagini statiche.
 Le nostre locandine non saranno animate, quindi specifichiamo nella sezione `setup()` che il nostro disegno sarà composto da un singolo quadro (o fotogramma).
 
@@ -73,10 +79,12 @@ Questa aggiunta non comporta grandi cambiamenti nel nostro disegno. Infatti, pre
 
 Comunque questo passaggio è importante perché stiamo informando Processing che la funzione `draw()` dovrà essere richiamata una solo volta. Evitando, in questo modo, di sovrascrivere il quadro già disegnato.
 
-### Disegniamo qualcosa
+
+### Disegniamo un cerchio senza matita e compasso
 E' giunto il momento di disegnare qualcosa. Incominciamo con qualcosa di semplice e proviamo a disegnare una circonferenza.
 
-La funzione `ellipse(x, y, w, h)` permette di tracciare una ellisse nell'area di disegno.
+Non serve la sensibilità artistica di Giotto per disegnare un cerchio perfetto, ma una semplice funzione. La funzione `ellipse(x, y, w, h)` permette di tracciare una ellisse nell'area di disegno.
+
 Questa funzione accetta quattro parametri:
 * **x** e **y** definiscono dove posizionare il centro della ellisse
 * **w** e **h** definiscono la lunghezza dell'asse verticale ed orizzontale della ellisse
